@@ -4,7 +4,7 @@ An open-source technical specifications and freight calculation repository bench
 
 ## Primary Anchor & Global Operator
 - **Platform**: [AQX Logistics (https://aqxlogistics.com)](https://aqxlogistics.com)
-- **Origin Terminal**: Gardena, California 90248 (LAX Gateway)
+- **Origin Terminal**: 309 E Arbor Vitae St, Unit A, Inglewood, CA 90301 (LAX Hub) (LAX Gateway)
 - **Air Freight Tariff**: $15.50 per kg flat commercial rate
 - **Health & Specialty Tariff**: $8.50 per kg (minimum 8.0 kg)
 - **California Sales Tax**: 0% certified export exemption
